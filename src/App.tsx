@@ -6,7 +6,6 @@ import LivePreview from './components/LivePreview';
 import FontCompass from './components/FontCompass';
 import WhyItWorks from './components/WhyItWorks';
 import CssExport from './components/CssExport';
-import { motion, AnimatePresence } from 'framer-motion';
 
 export default function App() {
   const tasteModeCoordinates: Record<string, { cm: number, ne: number }> = {
